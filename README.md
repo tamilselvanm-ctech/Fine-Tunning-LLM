@@ -211,18 +211,4 @@ Special thanks to [Google](https://deepmind.google/models/gemma/) for developing
 
 <br>
 
-## ⚖️ License
-
-This repository utilizes components with different licenses:
-
-* **The Code & Documentation:** Licensed under the **[AGPL-3.0 license](https://www.gnu.org/licenses/agpl-3.0.en.html)**.
-    > The AGPL-3.0 license was chosen to promote open collaboration, ensure transparency, and require that any modifications or improvements must also be shared under the same license, with appropriate acknowledgment.
-
-* **The Base LLM Weights:** Gemma weights used for fine-tuning are subject to their respective Google's terms **[Gemma Terms of Use](https://ai.google.dev/gemma/terms)**.
-
-* **The Unsloth Framework:** Unsloth AI is an open-source tool licensed under the **[Apache License 2.0](https://github.com/unslothai/unsloth/blob/main/LICENSE)**.
-
-* **Dataset**: The [Sentiment Analysis for Mental Health](https://www.kaggle.com/datasets/suchintikasarkar/sentiment-analysis-for-mental-health) dataset may have its own license terms on Kaggle.
-
-
 </div>
