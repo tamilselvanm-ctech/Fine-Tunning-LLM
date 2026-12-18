@@ -225,10 +225,4 @@ This repository utilizes components with different licenses:
 * **Dataset**: The [Sentiment Analysis for Mental Health](https://www.kaggle.com/datasets/suchintikasarkar/sentiment-analysis-for-mental-health) dataset may have its own license terms on Kaggle.
 
 
-<div align="center">
-  <br>
-  <a href="https://www.gnu.org/licenses/agpl-3.0.en.html">
-    <img src="https://github.com/user-attachments/assets/f3c6face-aa86-45da-8d20-d8ae25e49e28" alt="AGPLv3-Logo" width="200""></a>
-    &nbsp;&nbsp;&nbsp;&nbsp;
- 
 </div>
