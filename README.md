@@ -230,9 +230,5 @@ This repository utilizes components with different licenses:
   <a href="https://www.gnu.org/licenses/agpl-3.0.en.html">
     <img src="https://github.com/user-attachments/assets/f3c6face-aa86-45da-8d20-d8ae25e49e28" alt="AGPLv3-Logo" width="200""></a>
     &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.apache.org/licenses/LICENSE-2.0">
-    <img src="https://github.com/user-attachments/assets/bcf30286-f8b7-488a-8300-ec2464090c33" alt="Apache License 2.0" width="200"></a>
-    &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://ai.google.dev/gemma/terms">
-    <img src=https://github.com/user-attachments/assets/3f9684fa-2886-46cd-be48-5a27bf1ad57a alt="Google-Logo" width="80"></a>
+ 
 </div>
